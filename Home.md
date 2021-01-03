@@ -5,4 +5,5 @@ Welcome to the music-controller wiki!
 ``mkdir <projectfoldername>``
 ``cd <projectfoldername>``
 ``pipenv install django djangorestframework``
-
+``pipenv shell``
+``django-admin startproject music_controller_project .``
